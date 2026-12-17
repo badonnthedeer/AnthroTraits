@@ -6,3 +6,4 @@ url=https://github.com/badonnthedeer/AnthroTraits
 poster=poster.png
 icon=icon.png
 modversion=42_23
+require=\TchernoLib,\TraitTagFramework
