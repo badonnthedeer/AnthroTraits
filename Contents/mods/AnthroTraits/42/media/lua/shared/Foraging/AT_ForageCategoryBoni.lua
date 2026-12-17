@@ -1,6 +1,6 @@
 --require "Foraging/forageSystem";
 
-local ATGt = AnthroTraitsGlobals.CharacterTrait
+--[[ local ATGt = AnthroTraitsGlobals.CharacterTrait
 
 local originalPickRandomItemType = forageSystem.pickRandomItemType;
 
@@ -39,3 +39,4 @@ function forageSystem.pickRandomItemType(_zoneName, _rolledCategory)
     end
     return originalPickRandomItemType(_zoneName, _rolledCategory);
 end
+ ]]
